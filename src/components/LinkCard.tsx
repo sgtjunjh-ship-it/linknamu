@@ -9,7 +9,7 @@ export default function LinkCard({ title, url }: LinkCardProps) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="block w-full rounded-2xl border border-neutral-300 px-6 py-4 text-center font-medium transition hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-800"
+      className="block w-full rounded-3xl border border-[var(--glass-border)] bg-[var(--glass-bg)] px-6 py-4 text-center text-[15px] font-medium shadow-[var(--glass-shadow)] backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:bg-[var(--glass-hover)]"
     >
       {title}
     </a>
