@@ -3,9 +3,9 @@ import LinkCard from "@/components/LinkCard";
 
 // 더미 데이터: 나중에 진짜 내용으로 교체
 const profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  photo: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  photo: "https://placehold.co/150x150/orange/white",
 };
 
 const links = [
@@ -23,6 +23,7 @@ export default function Home() {
         width={160}
         height={160}
         priority
+        unoptimized
         className="h-40 w-40 rounded-full object-cover"
       />
       <h1 className="mt-4 text-2xl font-bold">{profile.name}</h1>
